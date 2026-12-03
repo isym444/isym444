@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "atcoder": {
   "solved": 1195,
   "rating": 891,
@@ -24,7 +24,7 @@
  },
  "words": {
   "Japanese": 19074,
-  "Chinese": 2145
+  "Chinese": 2150
  },
  "usaco": "Silver",
  "jlpt": "N1",
