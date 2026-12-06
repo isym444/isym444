@@ -132,11 +132,11 @@ English (native) · Español (native) · 日本語 (JLPT N1) · Français (B2) �
 <!-- STATS:START -->
 ## 📈 Live stats
 
-<sub>Pulled daily from my self-hosted study-progress API. Last updated 2026-12-05.</sub>
+<sub>Pulled daily from my self-hosted study-progress API. Last updated 2026-12-06.</sub>
 
 | AtCoder | Codeforces | CSES | 日本語 |
 |:---:|:---:|:---:|:---:|
-| **1,195** solved<br>rating **891** (peak 949) | **519** solved<br>rating **1,264** (peak 1,371) | **83** / 400<br>20% of the set | **19,074** words<br>JLPT N1 |
+| **1,199** solved<br>rating **924** (peak 949) | **519** solved<br>rating **1,264** (peak 1,371) | **83** / 400<br>20% of the set | **19,074** words<br>JLPT N1 |
 
 **USACO:** Silver · **ThemeCP virtual rating:** 1,146 over 37 contests
 
