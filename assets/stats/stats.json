@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "atcoder": {
   "solved": 1199,
   "rating": 924,
@@ -19,12 +19,12 @@
   "contests": 37
  },
  "cses": {
-  "solved": 83,
+  "solved": 84,
   "total": 400
  },
  "words": {
   "Japanese": 19074,
-  "Chinese": 2152
+  "Chinese": 2163
  },
  "usaco": "Silver",
  "jlpt": "N1",
