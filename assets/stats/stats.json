@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "atcoder": {
-  "solved": 1209,
+  "solved": 1211,
   "rating": 930,
   "peak": 949,
   "contests": 124
@@ -24,7 +24,7 @@
  },
  "words": {
   "Japanese": 19074,
-  "Chinese": 2203
+  "Chinese": 2208
  },
  "usaco": "Silver",
  "jlpt": "N1",
