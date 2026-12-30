@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "atcoder": {
-  "solved": 1214,
+  "solved": 1215,
   "rating": 930,
   "peak": 949,
   "contests": 124
  },
  "codeforces": {
-  "solved": 519,
+  "solved": 521,
   "rating": 1264,
   "peak": 1371,
   "contests": 34
@@ -24,7 +24,7 @@
  },
  "words": {
   "Japanese": 19074,
-  "Chinese": 2223
+  "Chinese": 2228
  },
  "usaco": "Silver",
  "jlpt": "N1",
